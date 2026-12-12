@@ -1,5 +1,3 @@
-# Building
-
 The tool library is a single shared library (`libdeep_learning.so` on Linux and
 FreeBSD, `deep_learning.dll` on Windows) that SAGA loads like any other tool
 library. Building it needs:
