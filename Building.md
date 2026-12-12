@@ -134,7 +134,7 @@ environment variable `SAGA`.
   `models/<name>/<name>.py`) and model descriptions (`models/<name>/*.json`)
   are compiled into the library. After changing one, rebuild; CMake notices the
   change by itself. JSON files are checked at build time.
-**clangd (LSP):** for code completion and error checking in editors that
+- **clangd (LSP):** for code completion and error checking in editors that
   speak the Language Server Protocol (VS Code, Neovim, Vim, Emacs, Qt Creator,
   ...). The build writes `build/compile_commands.json`. clangd looks for it in
   the project root and in `build/`; if your build directory has another name or it does not work,
