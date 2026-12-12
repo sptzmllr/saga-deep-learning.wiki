@@ -1,5 +1,3 @@
-# Running the tools: uv or your own Python
-
 Every tool of this library brings its own Python code. What it needs to run
 that code is a Python with the right packages. There are two ways to provide
 it, chosen in each tool under **Python → Run with**:
