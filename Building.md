@@ -134,15 +134,17 @@ environment variable `SAGA`.
   `models/<name>/<name>.py`) and model descriptions (`models/<name>/*.json`)
   are compiled into the library. After changing one, rebuild; CMake notices the
   change by itself. JSON files are checked at build time.
-- **clangd (LSP):** the build writes `build/compile_commands.json`. clangd looks for
-  it in the project root and in `build/`; if your build directory has another
-  name, link the file into the project root:
+**clangd (LSP):** for code completion and error checking in editors that
+  speak the Language Server Protocol (VS Code, Neovim, Vim, Emacs, Qt Creator,
+  ...). The build writes `build/compile_commands.json`. clangd looks for it in
+  the project root and in `build/`; if your build directory has another name or it does not work,
+  link the file into the project root:
 
   ```sh
   ln -s build/compile_commands.json .
   ```
 
-  The generated headers (e.g. `dynamic_world_py.h`)
-  exist only after the first build, so clangd reports them as missing until then.
+  The generated headers (e.g. `dynamic_world_py.h`) exist only after the first
+  build, so clangd reports them as missing until then.
 - **CI:** every push builds on Windows, Debian sid, Fedora and FreeBSD, and
   checks the Python scripts and JSON files. See the badges on the README.
