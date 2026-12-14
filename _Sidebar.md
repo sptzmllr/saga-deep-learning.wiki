@@ -1,3 +1,4 @@
 - [[Home]]
 - [[Python Environments]]
+- [[Resources]]
 - [[Building]]
